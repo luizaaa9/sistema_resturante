@@ -1,0 +1,71 @@
+Avaliar e Encontrar Restaurantes
+
+ Descrição do Projeto
+É um sistema web que permite aos usuários:
+- Visualizar restaurantes próximos no mapa.
+- Cadastrar restaurantes com informações como nome, tipo de comida, endereço, fotos e descrição.
+- Comentar e curtir restaurantes em tempo real.
+- Buscar restaurantes por proximidade ou tipo de comida.
+
+
+Tecnologias Utilizadas
+
+Back-end
+- Laravel → Criação de rotas, controllers e API REST.
+- mySQL → Banco de dados para armazenar restaurantes e usuários.
+
+ Front-end
+- Vue.js + JavaScript → Interface dinâmica, consumo da API e interações.
+- TailwindCSS → Layout moderno, responsivo e estilizado.
+
+ Funcionalidades Avançadas
+- Leaflet.js → Mapas interativos e marcação de restaurantes.
+- Firebase → Comentários e curtidas em tempo real.
+- Cloudinary → Upload e armazenamento de imagens.
+
+Comunicação
+- JSON → Formato de dados entre front-end e back-end.
+
+
+Funcionalidades do Sistema
+- Cadastro de restaurantes com informações completas.
+- Exibição de restaurantes em mapa interativo.
+- Busca por nome, tipo de comida ou proximidade.
+- Curtidas e comentários em tempo real.
+- Upload de fotos dos restaurantes.
+- Interface responsiva para desktop e mobile.
+
+
+
+ Plano Semanal 
+
+Semana 1 – Planejamento e Configuração
+- Criar repositório no GitHub.  
+- Instalar Laravel + Vue.js + PostgreSQL.  
+- Estruturar pastas do projeto.  
+- Configurar arquivos `.env` e conexão com banco.  
+
+Semana 2 – CRUD de Restaurantes
+-  Criar tabela `restaurantes` no PostgreSQL com campos: nome, tipo, endereço, latitude, longitude, descrição, imagem.  
+-  Criar rotas, controllers e modelos no Laravel.  
+-  Implementar front-end básico para cadastrar, listar e editar restaurantes.  
+
+Semana 3 – Integração com Leaflet.js
+-  Exibir restaurantes no mapa com marcadores.  
+-  Mostrar localização atual do usuário.  
+-  Adicionar pop-ups com informações básicas de cada restaurante.  
+
+Semana 4 – Comentários e Curtidas (Firebase)
+-  Configurar Firebase Realtime Database ou Firestore.  
+-  Implementar sistema de comentários em tempo real.  
+-  Adicionar curtidas que atualizam instantaneamente para todos os usuários.  
+
+Semana 5 – Filtro e Busca
+-  Implementar busca por nome ou tipo de comida.  
+-  Filtro por proximidade usando geolocalização do navegador.  
+-  Atualizar resultados no mapa dinamicamente.  
+
+Semana 6 – Upload de Fotos e Design
+-  Permitir upload de imagens dos restaurantes via Cloudinary.  
+-  Melhorar layout com TailwindCSS (cartões, menus, responsividade).  
+-  Testar interface em desktop e mobile.  
